@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'squirrel-rush:' + scope + ':';
-const version = prefix + 'v3';
+const version = prefix + 'v4';
 const assets = ['SquirrelRush.html', 'index.html', 'manifest.webmanifest',
   'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
