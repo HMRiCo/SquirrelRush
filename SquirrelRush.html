@@ -2,6 +2,18 @@
 <html lang="de">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Squirrel Rush – Wald-Arcade</title>
+<meta name="theme-color" content="#102d24">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<script>
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(error =>
+      console.warn('Offlinebetrieb nicht verfügbar', error));
+  });
+}
+</script>
 <style>
 :root{color-scheme:dark;--cream:#fff0ce;--gold:#ffbf69}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:system-ui,-apple-system,Segoe UI,sans-serif}body{background:radial-gradient(ellipse at 50% 0%,#39533b,#14261e 65%);color:var(--cream);padding:clamp(7px,2vw,24px);display:flex;align-items:center;min-height:100vh}
 .shell{width:min(1400px,100%);margin:auto}button{font:inherit;border:0;cursor:pointer;color:inherit;touch-action:manipulation}button:hover{filter:brightness(1.13)}button:focus-visible{outline:3px solid #fff4bc;outline-offset:3px}button:disabled{opacity:.42;cursor:default}.mast{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px}.brand{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:1.9px;font-weight:800;color:#e5d7b4}.brandmark{width:37px;height:37px;background:#d99241;border:2px solid #f6c784;border-radius:12px;display:grid;place-items:center;font-size:22px;box-shadow:0 3px 0 #805128}.mastbuttons{display:flex;gap:7px}.small{background:#ffffff0b;border:1px solid #ffffff24;border-radius:10px;padding:8px 11px;font-size:13px;font-weight:700;color:#ece9d7;white-space:nowrap}
